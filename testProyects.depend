@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1776813930 source:c:\users\luxerburgo\desktop\proyectos en c\testproyects\main.c
+	<stdio.h>
+	<stdlib.h>
+	"pila.h"
+
+1776813559 source:c:\users\luxerburgo\desktop\proyectos en c\testproyects\pila.c
+	<stdio.h>
+	"pila.h"
+
+1776813562 c:\users\luxerburgo\desktop\proyectos en c\testproyects\pila.h
+
